@@ -1,0 +1,3 @@
+tx_id	tx_biotype	tx_seq_start	tx_seq_end	tx_cds_seq_start	tx_cds_seq_end	gene_id	tx_support_level	tx_id_version
+ENST00000558545	protein_coding	42562736	42607174	42581126	42606918	ENSG00000120659	1	ENST00000558545.6
+ENST00000398795	protein_coding	42574152	42608013	42574304	42606918	ENSG00000120659	1	ENST00000398795.7
